@@ -1,6 +1,6 @@
 # ROS Lab
 
-Collection of robotics and computer-science lab exercises, including ROS topics and services, SLAM, MoveIt, TF, Arduino integration, URDF models, and sorting algorithms.
+A collection of robotics and computer-science lab exercises covering ROS, SLAM, MoveIt, TF, Arduino, URDF, and sorting algorithms.
 
 ## Contents
 
